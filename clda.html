@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> CLDA PROJECT </title>
+    <style>
+      body {
+        align-items: center;
+        text-align: center;
+        background-image: url('https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTd0OHNoaDBqZ3pja202a2htMjNkY3RzN2dxNTR6ZnozNnk1dGF2eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zNbqGADAp9bSU/giphy.gif');
+        background-size: cover;
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .menu-links {
+        display: inline-block; /* Center the menu */
+        margin-top: 20px;
+        background: rgba(255, 255, 255, 0.73);
+        border-radius: 15px;
+        padding: 10px;
+        text-align: center;
+        border-style: solid;
+      }
+
+      .menu-links a {
+        text-decoration: none;
+        color: black;
+        background-color: rgba(80, 168, 255, 0.75);
+        padding: 10px 15px;
+        margin: 5px;
+        border-radius: 10px;
+        display: inline-block;
+        border-style: double;
+        border-width: thick;
+        font-weight: bold;
+      }
+
+      .menu-links a:hover {
+        background-color: rgba(60, 148, 235, 0.85);
+        color: white;
+      }
+
+      h1 {
+        text-align: center;
+        background-color: rgba(80, 168, 255, 0.75);
+        border-style: double;
+        border-radius: 15px;
+        border-width: thick;
+        margin: 10px auto;
+      }
+
+      .coke,
+      .block,
+      .uncw,
+      .champ,
+      .cape,
+      .clda {
+        text-align: center;
+        background-color: rgb(0, 0, 0);
+        border-style: solid;
+        border-radius: 15px;
+        border-width: thick;
+        color: white;
+        height: auto;
+        width: 750px;
+        margin: 20px auto;
+      }
+
+      .coke {
+        background-image: url("https://i.ibb.co/PvDczf2y/AR-Coke-4x3-3-f61eb8443de5440591b42dc93926370d.jpg");
+        color: black;
+        
+        
+      }
+
+      .clda {
+        background-image: url("https://i.ibb.co/q3r1S3rb/image.png");
+        color: whitesmoke;
+      }
+      .uncw {
+        background-image: url("https://uncw.edu/media/images/hero/crest-campus-building-uncw-5269-hero-interior-level4.jpg");
+      }
+
+      .block {
+        background-image: url("https://www.trailborn.com/surf-sound/wp-content/uploads/sites/11/2024/12/01_PHASE-2_Property-Homepage_Trailborn-SurfSoundWhat-to-Explore-Image-2.jpg");
+        color: black;
+      }
+
+      .champ {
+        background-image: url("https://static.wixstatic.com/media/2ce219_3e6280fe59e0493c8ee4397da5aeda00~mv2.png/v1/fill/w_428,h_399,al_c,q_85,enc_avif,quality_auto/2ce219_3e6280fe59e0493c8ee4397da5aeda00~mv2.png");
+        color: rgb(172, 214, 232);
+      }
+
+      .cape {
+        background-image: url("https://cdnassets.hw.net/9f/f0/acbc5dec48168c79931bea3776d9/f135d214748a41b585e5a1468673809f.jpg");
+        
+      }
+      
+        .capeimg {
+          width: 600px;
+          height: 300px;
+          border-style: solid;
+          border-width: thick;
+          color: #ffffff;
+          border-radius: 10px;
+        }
+      
+      .cokeimg {
+        width: 700px;
+        height: 300px;
+        border-style: solid;
+        border-width: thick;
+        color: aliceblue;
+        border-radius: 10px;
+        border-color: black;
+      }
+
+      
+      p {
+        font-size: 20px;
+      }
+      
+      .capecon {
+        border-style: solid;
+        background-color: rgba(0, 0, 255, 0.37);
+        flex-wrap: wrap;
+        height: auto;
+        width: 800px;
+        border-width: thick;
+      }
+      .uncwcon {
+        border-style: solid;
+        background-color: rgba(255, 255, 255, 0.57);
+        flex-wrap: wrap;
+        height: auto;
+        width: 800px;
+        border-width: thick;
+      }
+      .champcon {
+        border-style: solid;
+        background-color: rgba(72, 79, 112, 0.57);
+        flex-wrap: wrap;
+        height: auto;
+        width: 800px;
+        border-width: thick;
+      }
+      
+      .cokecon {
+        border-style: solid;
+        background-color: rgba(237, 21, 21, 0.57);
+        flex-wrap: wrap;
+        height: auto;
+        width: 800px;
+        border-width: thick;
+      }
+      
+      .cldacon {
+        border-style: solid;
+        background-color: rgba(255, 255, 255, 0.57);
+        flex-wrap: wrap;
+        height: auto;
+        width: 800px;
+        border-width: thick;
+      }
+      
+      .blockcon {
+        border-style: solid;
+        background-color: rgba(255, 189, 189, 0.72);
+        flex-wrap: wrap;
+        height: auto;
+        width: 800px
+      }
+      
+
+      .cokecon,
+      .blockcon,
+      .uncwcon,
+      .champcon,
+      .capecon,
+      .cldacon {
+        display: flex;              
+        flex-direction: column;    
+        justify-content: center;   
+        align-items: center;       
+        margin: 30px auto;         
+      }
+      .hmcon {
+        height: 29px;
+        border-style: solid;
+        width: 800px;
+      }
+      .hm {
+        height: 80px;
+        width: 40px;
+      }
+      p {
+        border-style: solid;
+        background-color: rgba(240, 248, 255, 0.41);
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <!-- Navigation Menu -->
+    <div class="menu-links">
+      <a href="#coke">Coke A Cola District</a>
+      <a href="#trailborn">Trail Born (Blockade Runner)</a>
+      <a href="#uncw">UNCW Marine Biology</a>
+      <a href="#champion">Champion Vals</a>
+      <a href="#capeFear">Cape Fear Community College</a>
+    </div>
+
+    <!-- Content Sections -->
+    <div class="cldacon">
+    <h1 class="clda"> Clda Project </h1>
+    <p class="clda"> We went to many cool places this year, wich were, Coke A Cola Warehouse, Trailborn (Formerly Blockade Runner), Champoin Vals, And Cape Fear Community college.</p>
+    </div>
+    
+    <div class="cokecon">
+    <div id="coke" class="coke">
+      <h1 class="coke"> Coca-Cola Warehouse</h1>
+      <p> The Coca-Cola Warehouse was the first field trip my class went on. They showed us how they took an old building and transformed it into a warehouse. They also taught us about real estate. At first, it may look like just a building, but warehouses require a lot of communication, especially if you are repurposing an old Building. Using an old building and transforming it into a warehouse also shows us adaptability.</p>
+    </div>
+    <img class="cokeimg" src="https://i.ibb.co/5grYMVx6/image.png" alt="image">
+      </div>
+    
+    <div class="blockcon">
+    <div id="trailborn" class="block">
+      <h1 class="block">Trail Born (Blockade Runner)</h1>
+      <p> Trail Born (Formally known as "Blockcade Runner") is a big vacation hotel, And what we learned was how to be hospatible and also requires communicating to get things done. We went around the hotel and went to 4 stations. Station #1 We sat down and talked asked questions. Station #2 we went into the kitchen where we saw where the food was made and gaint freezers for food. Station #3 We learned how to fold towels fast and effectively. Station #4 We simply went to the roof and saw the beautiful visuals and view. </p>
+    </div>
+      <img class="block" src="https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,q_75,w_1200/v1/crm/wilmingtonnc/Aerial_AFE9657D-9100-4E09-A0A38FF6D590DDDB_404da4cf-1094-4be3-84421c8706ba7d5f.jpg" alt="image">
+      </div>
+    <div class="uncwcon">
+    <div id="uncw" class="uncw">
+      <h1 class="uncw">UNCW Marine Biology</h1>
+      <p> UNCW's Marine Biology gave us a hands on expirence with a group to create a hook that would catch the most nets affectivly with an rc boat, Collaberation and communication with your group was the key to make a seccusful and affective hook. This was one of my favorite expirences! We also got to see an Sea Squirt or a "Tunicate".  </p>
+    </div>
+      <img class="uncw" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4hfPyzv8BDigAazYVHChBUfADeHO3MjnkAg&s" alt="image">
+</div>
+    
+    <div class="champcon">
+    <div id="champion" class="champ">
+      <h1 class="champ">Champion Valves</h1>
+      <p>Champoin Valves INC. Offers cheap valiable solutions for waterflow. They showed us how they us a simulation on how they worked but in a smaller scale. Theres a lever and pulling it allows water to flow one direction aswell as stop water flow completely.</p>
+    </div>
+      <img class="champ" src="https://media.licdn.com/dms/image/v2/C4E1BAQHO3nrhbJNKPw/company-background_10000/company-background_10000/0/1584372601626/champion_valves_inc__cover?e=2147483647&v=beta&t=PWgKRs0VsVPiQkl0qMzQj5cls1v8AaKZxINEKSz-vyM" alt="image">
+      </div>
+
+    <div class="capecon">
+    <div id="capeFear" class="cape">
+      <h1 class="cape">Cape Fear Community College</h1>
+      <p>At Cape Fear Community College we learned Nuclear engineering with hands on expirence, We were able to to wear the suits they use, They let one of my classmates use a VR Headset and he got to see a 360 view of a real power plant. </p>
+    </div>
+      <img class="capeimg" src="https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2023/09/Cape-Fear-CC-USE-THIS-ONE-2-scaled.jpg" alt="image">
+      </div>
+
+     <!-- <p> Honorable mention: <img class="hm" src="https://i.ibb.co/CpbCgxmP/image.png" alt="hi"></p> -->
+
+  </body>
+</html>
